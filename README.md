@@ -1,8 +1,6 @@
-# 3D E-Commerce Platform with AR
+# SpinShop 360 - 3D E-Commerce Platform with AR
 
 A modern, interactive e-commerce platform featuring 3D product visualization, augmented reality (AR) viewing, real-time customization, and a complete shopping experience.
-
-![3D E-Commerce Platform](https://images.unsplash.com/photo-1486312338219-ce68d2c6f44d?auto=format&fit=crop&w=1200&q=80)
 
 ## ✨ Features
 
@@ -77,49 +75,6 @@ npm i -g vercel
 vercel
 ```
 
-Or connect your GitHub repository to Vercel:
-- Go to [vercel.com](https://vercel.com)
-- Click "New Project"
-- Import your GitHub repository
-- Add environment variables
-- Click "Deploy"
-
-### Deploy to Netlify
-
-1. **Install Netlify CLI** (optional)
-```bash
-npm i -g netlify-cli
-```
-
-2. **Deploy**
-```bash
-netlify deploy --prod
-```
-
-Or use Netlify's web interface:
-- Go to [netlify.com](https://netlify.com)
-- Click "Add new site" → "Import an existing project"
-- Connect your GitHub repository
-- Build command: `npm run build`
-- Publish directory: `dist`
-- Add environment variables
-- Click "Deploy"
-
-### Environment Variables for Deployment
-
-Make sure to add these environment variables in your deployment platform:
-- `VITE_SUPABASE_URL`
-- `VITE_SUPABASE_PUBLISHABLE_KEY`
-- `VITE_SUPABASE_PROJECT_ID`
-
-## 🏗️ Build for Production
-
-```bash
-npm run build
-```
-
-The build output will be in the `dist` directory.
-
 ## 📱 Using AR Features
 
 1. Open the app on a mobile device (iOS 12+ or Android 8+)
@@ -134,19 +89,6 @@ The build output will be in the `dist` directory.
 
 Edit `src/data/products.ts` to add new products with 3D models.
 
-### Uploading Custom Models
-
-1. Go to any product page
-2. Click "Upload Custom Model"
-3. Select a `.glb` file
-4. The model will replace the current product model
-
-### Styling
-
-- Global styles: `src/index.css`
-- Theme configuration: `tailwind.config.ts`
-- Design system tokens: CSS variables in `src/index.css`
-
 ## 🗃️ Database Schema
 
 The app uses Supabase with the following tables:
@@ -155,16 +97,5 @@ The app uses Supabase with the following tables:
 - `orders` - Order records
 - `order_items` - Order line items
 
-## 🔒 Security
-
-- Row Level Security (RLS) enabled on all tables
-- User authentication required for cart, wishlist, and orders
-- Secure file uploads to Supabase Storage
-
-## 🤝 Contributing
-
-Contributions are welcome! Please feel free to submit a Pull Request.
-
-## 📄 License
-
-This project is open source and available under the [MIT License](LICENSE).
+## Live Preview
+https://spinshop360.vercel.app/
